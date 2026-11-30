@@ -20,7 +20,7 @@ Completar y marcar antes de enviar. Guardar las imágenes en `docs/evidencias/` 
 
 | Evidencia | URL |
 |---|---|
-| Repositorio | PENDIENTE |
+| Repositorio | https://github.com/20242505/Pr-cticaFinalDevOPs |
 | GitHub Pages | PENDIENTE |
 | GHCR | PENDIENTE |
-| Actions | PENDIENTE |
+| Actions | https://github.com/20242505/Pr-cticaFinalDevOPs/actions |

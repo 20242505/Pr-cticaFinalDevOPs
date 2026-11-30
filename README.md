@@ -2,7 +2,7 @@
 
 Proyecto final de **Electiva 1: Introducción a DevOps (ITLA 2026-C-3)**. Es una aplicación web para administrar tareas, respaldada por Node.js, Express y SQLite, con pruebas automatizadas, contenedor de producción, CI/CD, métricas, logs centralizados y alertas.
 
-> Antes de entregar: sustituir `NOMBRE 1`, `NOMBRE 2` y `NOMBRE 3` por los integrantes y agregar aquí la URL del repositorio público, de GitHub Pages y del paquete GHCR.
+> Repositorio público: <https://github.com/20242505/Pr-cticaFinalDevOPs>. Antes de presentar, sustituir `NOMBRE 1`, `NOMBRE 2` y `NOMBRE 3` por los integrantes y confirmar las URLs de Pages y GHCR después de la primera ejecución exitosa del workflow.
 
 ## Integrantes
 
@@ -182,6 +182,12 @@ Consulta útil de logs en Grafana Explore: `{job="tareas-devops"}`.
 - [Manual de operaciones](docs/MANUAL_OPERACIONES.md)
 - [Guion de presentación y demo](docs/PRESENTACION.md)
 - [Lista de evidencias para entregar](docs/EVIDENCIAS.md)
+
+## Entregables descargables
+
+- [Código fuente en ZIP](entregables/codigo-fuente.zip)
+- [Documentación del proyecto en PDF](entregables/documentacion.pdf)
+- [Presentación en PowerPoint](entregables/presentacion.pptx)
 
 ## Seguridad y buenas prácticas
 
