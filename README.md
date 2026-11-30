@@ -6,9 +6,7 @@ Proyecto final de **Electiva 1: Introducción a DevOps (ITLA 2026-C-3)**. Es una
 
 ## Integrantes
 
-- NOMBRE 1 — MATRÍCULA
-- NOMBRE 2 — MATRÍCULA
-- NOMBRE 3 — MATRÍCULA (si aplica)
+PEDRO EUSEBIO - 20242505
 
 ## Resultado
 
