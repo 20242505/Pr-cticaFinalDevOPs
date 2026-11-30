@@ -1,0 +1,29 @@
+groups:
+  - name: tareas-devops
+    rules:
+      - alert: AplicacionNoDisponible
+        expr: up{job="tareas-devops"} == 0
+        for: 1m
+        labels:
+          severidad: critica
+        annotations:
+          resumen: "La aplicación de tareas no responde"
+          descripcion: "Prometheus no ha podido consultar /metrics durante más de un minuto."
+
+      - alert: ErroresHTTPAltos
+        expr: sum(rate(http_requests_total{estado=~"5.."}[5m])) > 0.1
+        for: 2m
+        labels:
+          severidad: advertencia
+        annotations:
+          resumen: "La aplicación está produciendo errores HTTP 5xx"
+          descripcion: "La tasa de respuestas 5xx superó 0.1 solicitudes por segundo durante dos minutos."
+
+      - alert: LatenciaHTTPAlta
+        expr: histogram_quantile(0.95, sum by (le) (rate(http_request_duration_seconds_bucket[5m]))) > 1
+        for: 3m
+        labels:
+          severidad: advertencia
+        annotations:
+          resumen: "Latencia p95 superior a un segundo"
+          descripcion: "El percentil 95 de latencia permaneció por encima de un segundo durante tres minutos."

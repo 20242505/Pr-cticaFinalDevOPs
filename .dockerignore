@@ -1,0 +1,9 @@
+.git
+.github
+coverage
+data
+docs
+monitoring
+node_modules
+npm-debug.log
+tests

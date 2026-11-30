@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Gestor de tareas del proyecto final DevOps de ITLA">
+  <title>DevTasks — ITLA</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="app-shell">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">ITLA · Proyecto Final DevOps</p>
+        <h1>DevTasks</h1>
+        <p class="subtitle">Organiza el trabajo del equipo y observa el estado de la aplicación.</p>
+      </div>
+      <div id="health" class="health" aria-live="polite">
+        <span class="health-dot"></span>
+        <span>Comprobando servicio…</span>
+      </div>
+    </header>
+
+    <section class="card" aria-labelledby="new-task-title">
+      <h2 id="new-task-title">Nueva tarea</h2>
+      <form id="task-form">
+        <label class="sr-only" for="task-title">Título de la tarea</label>
+        <input id="task-title" name="titulo" maxlength="120" placeholder="Ej. Verificar el pipeline de producción" required autocomplete="off">
+        <button type="submit">Agregar</button>
+      </form>
+      <p id="message" class="message" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="card" aria-labelledby="task-list-title">
+      <div class="section-heading">
+        <h2 id="task-list-title">Tareas del equipo</h2>
+        <span id="counter" class="counter">0 tareas</span>
+      </div>
+      <ul id="task-list" class="task-list"></ul>
+      <div id="empty-state" class="empty-state">
+        <span aria-hidden="true">✓</span>
+        <p>No hay tareas todavía. Agrega la primera.</p>
+      </div>
+    </section>
+
+    <footer id="observability-links">
+      <a href="/health">Salud</a>
+      <a href="/metrics">Métricas Prometheus</a>
+      <a href="/api/metrics">Resumen JSON</a>
+    </footer>
+  </main>
+</body>
+</html>
